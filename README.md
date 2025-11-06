@@ -4,6 +4,8 @@ A small, beginner-friendly Library Management System written in Python for first
 
 ## Project authors
 -  Hussain Raza Khan
+-  HussainRazaKhanBaloch@gmail.com
+-  https://github.com/HusineRzaKhan
 
 ## Description
 The program models a small library with a list of books and provides menu-driven operations to display, lend, add, return, search, and remove books. It uses a `Library` class with an internal book list and a lend dictionary to track which user has borrowed a book.
